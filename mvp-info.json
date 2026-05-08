@@ -1,0 +1,19 @@
+{
+  "name": "ReportWriter AI — SaaS Demo",
+  "slug": "reportwriter-ai-saas-demo",
+  "created_at": "2026-05-08T04:38:43.787Z",
+  "stack": {
+    "frontend": "React + Vite + Tailwind CSS",
+    "backend": "Node.js + Express",
+    "database": "SQLite",
+    "testing": "Playwright",
+    "deployment": "Render"
+  },
+  "urls": {
+    "frontend_local": "http://localhost:5173",
+    "backend_local": "http://localhost:3001",
+    "frontend_prod": "https://reportwriter-ai-saas-demo-web.onrender.com",
+    "backend_prod": "https://reportwriter-ai-saas-demo-api.onrender.com"
+  },
+  "status": "scaffolded"
+}
